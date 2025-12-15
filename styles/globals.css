@@ -1,0 +1,12 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html, body, #__next {
+  height: 100%;
+}
+
+/* Custom small utilities */
+.text-primary { color: theme('colors.primary') }
+.bg-primary { background-color: #0b2545 }
+.bg-accent { background-color: #ff8b1a }
